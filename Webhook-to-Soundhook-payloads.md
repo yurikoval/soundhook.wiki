@@ -88,20 +88,13 @@ POST URL
 
 PAYLOAD
 
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<callout>
-    <parameter name="SoldToContactCity">
-        DataSource.SoldToContact.City
-    </parameter>
-    <parameter name="Country">
-        DataSource.SoldToContact.Country
-    </parameter>
-    <parameter name="PaymentCurrency">
-        DataSource.Payment.Currency
-    </parameter>
-    <parameter name="PaymentAmount">
-        Payment.Amount
-    </parameter>
+```xml
+<?xml version="1.0" encoding="UTF-8"?><callout>
+<parameter name="account_id">11111111</parameter>
+<parameter name="SoldToContactCountry">Afghanistan</parameter>
+<parameter name="PaymentMethodCity"></parameter>
+<parameter name="PaymentCurrency"></parameter>
+<parameter name="PaymentAmount">$10.00</parameter>
+<parameter name="timestamp">2016-10-06T05:44:14.564-0700</parameter>
 </callout>
 ```
