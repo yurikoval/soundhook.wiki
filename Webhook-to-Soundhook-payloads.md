@@ -89,8 +89,19 @@ POST URL
 PAYLOAD
 
 ```
-{
-	"user_name"	: <User name>,
-	"text"		: <Youtube link>
-}
+<?xml version="1.0" encoding="UTF-8"?>
+<callout>
+    <parameter name="SoldToContactCity">
+        DataSource.SoldToContact.City
+    </parameter>
+    <parameter name="Country">
+        DataSource.SoldToContact.Country
+    </parameter>
+    <parameter name="PaymentCurrency">
+        DataSource.Payment.Currency
+    </parameter>
+    <parameter name="PaymentAmount">
+        Payment.Amount
+    </parameter>
+</callout>
 ```
